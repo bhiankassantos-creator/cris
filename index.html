@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Seu Melhor Amigo é Gay?</title>
+    <style>
+        body {
+            background-color: #f8c8e4; /* Rosa claro */
+            color: white;
+            font-family: Arial, sans-serif;
+            text-align: center;
+            padding: 50px;
+        }
+        
+        h1 {
+            font-size: 3em;
+            margin-bottom: 30px;
+        }
+
+        .button {
+            background-color: #f9a6c1;
+            border: none;
+            padding: 20px 40px;
+            font-size: 1.5em;
+            cursor: pointer;
+            margin: 10px;
+            border-radius: 10px;
+        }
+
+        .button:hover {
+            background-color: #f78cbf;
+        }
+
+        .move {
+            position: relative;
+            animation: moveButton 1s infinite alternate;
+        }
+
+        @keyframes moveButton {
+            0% { left: 0; }
+            100% { left: 20px; }
+        }
+    </style>
+</head>
+<body>
+
+    <h1>O Cris é gay?</h1>
+    <button class="button" id="sim">Sim</button>
+    <button class="button move" id="nao">Não</button>
+
+    <script>
+        // Ação ao clicar no "Sim"
+        document.getElementById('sim').addEventListener('click', function() {
+            alert('A resposta é SIM!');
+        });
+
+        // Ação ao clicar no "Não" (movendo o botão)
+        document.getElementById('nao').addEventListener('click', function() {
+            alert('A resposta é NÃO!');
+        });
+    </script>
+
+</body>
+</html>
